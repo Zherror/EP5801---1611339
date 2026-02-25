@@ -27,4 +27,4 @@ clean_all:
 	@rm -rf $(BUILD)
 
 clean:
-	@rm -rf $(BUILD)/main*
+	@rm -rf $(BUILD)/*.o
