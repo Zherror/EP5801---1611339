@@ -60,7 +60,8 @@ int main() {
 
     } else if (state == 'c') {
         system("clear");
-        printf("Realice una operacion aritmetica");
+        printf("Ingrese la operacion a realizar (no soporta flotantes por el momento):\n\n");
+        calculasion();
     }
     
 
